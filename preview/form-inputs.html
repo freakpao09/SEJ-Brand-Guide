@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Form · Inputs</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>body{padding:20px;background:#fff;font-family:var(--font-sans);}
+label{display:block;font-weight:700;font-size:12px;color:var(--fg-1);margin-bottom:6px;}
+input,select{font-family:var(--font-sans);font-size:14px;padding:10px 12px;border:1px solid var(--border-2);border-radius:2px;width:100%;box-sizing:border-box;background:#fff;color:var(--fg-1);}
+input:focus,select:focus{outline:none;border-color:var(--sej-green);box-shadow:var(--shadow-focus);}
+.row{margin-bottom:12px;}
+.newsletter{display:flex;gap:0;margin-top:16px;}
+.newsletter input{border-right:none;border-radius:4px 0 0 4px;}
+.newsletter button{background:var(--sej-green);color:var(--sej-forest-deep);border:none;padding:0 20px;font-weight:700;border-radius:0 4px 4px 0;cursor:pointer;font-size:14px;}
+</style></head>
+<body>
+  <div class="row"><label>Email address</label><input type="email" placeholder="you@company.com"></div>
+  <div class="row"><label>Category</label><select><option>SEO</option><option>PPC</option><option>Content</option></select></div>
+  <label style="margin-top:8px;">Newsletter signup (inline)</label>
+  <div class="newsletter">
+    <input type="email" placeholder="Work email">
+    <button>Subscribe</button>
+  </div>
+</body></html>

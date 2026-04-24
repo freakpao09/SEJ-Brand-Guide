@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Article Card</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>body{padding:20px;background:var(--bg-2);font-family:var(--font-sans);}
+.card{background:#fff;border:1px solid var(--border-1);border-radius:var(--radius-md);overflow:hidden;max-width:380px;transition:box-shadow 200ms var(--ease-out);}
+.card:hover{box-shadow:var(--shadow-2);}
+.img{aspect-ratio:16/9;background:linear-gradient(135deg,#11342b,#229850);position:relative;}
+.img::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 40%, rgba(94,200,42,0.4), transparent 50%);}
+.body{padding:16px 18px 18px;}
+.eyebrow-row{display:flex;gap:6px;margin-bottom:8px;}
+.tag{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--fg-accent);}
+.title{font-size:18px;font-weight:700;line-height:1.2;color:var(--fg-1);margin:0 0 8px;letter-spacing:-0.01em;}
+.dek{font-family:var(--font-serif);font-size:14px;color:var(--fg-2);line-height:1.5;margin:0 0 14px;}
+.byline{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--fg-2);}
+.av{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#bfc1c5,#5ec82a);}
+.name{font-weight:700;color:var(--fg-1);}
+</style></head>
+<body>
+  <div class="card">
+    <div class="img"></div>
+    <div class="body">
+      <div class="eyebrow-row"><span class="tag">SEO</span><span class="tag" style="color:var(--fg-3)">·</span><span class="tag">Generative AI</span></div>
+      <h3 class="title">68 Million AI Crawler Visits Show What Drives AI Search Visibility</h3>
+      <p class="dek">New data shows how citation and mention behavior differs across four major LLMs — and why it matters for SEO teams.</p>
+      <div class="byline"><div class="av"></div><div><div class="name">By Matt G. Southern</div><div>7 min read · 7.1K Reads · Apr 20, 2026</div></div></div>
+    </div>
+  </div>
+</body></html>
